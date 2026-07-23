@@ -91,6 +91,18 @@ Binary classification
 Multiclass classification
 Regression
 
+#Training and Testing :
+
+Training is the process where a machine learning model learns patterns from the dataset.
+
+Testing checks how well the trained model performs on new data that it has not seen before.
+
+Train-Test Split
+
+Usually, the dataset is divided into two parts:
+# 80% → Training
+# 20% → Testing
+
 *Day 5
 Date: 17 july 2026*
 
