@@ -95,19 +95,19 @@ Hyperparameter tuning is the process of finding the best values for a machine le
 
 A hyperparameter is a setting that is decided before model training.
 
-# Random Forest
+Random Forest
 Hyperparameter	Meaning
 n_estimators -	Number of trees
 max_depth	- Maximum depth of each tree
 min_samples_split -	Minimum samples required to split a node
 
-# KNN
+kNN
 Hyperparameter	Meaning
 n_neighbors	- Number of nearest neighbors
 weights	- How neighbors contribute
 metric -	Distance calculation method
 
-# SVM
+SVM
 Hyperparameter	Meaning
 C	- Controls penalty for errors
 kernel -	Type of decision boundary
